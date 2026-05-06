@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>RPL - Roti Kacang</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h2>🍞 RPL</h2>
+    <button onclick="showTab('potensi')">Potensi</button>
+    <button onclick="showTab('analisis')">Analisis</button>
+    <button onclick="showTab('konsep')">Konsep</button>
+    <button onclick="showTab('usecase')">Use Case</button>
+    <button onclick="showTab('activity')">Activity</button>
+    <button onclick="showTab('diagram')">Diagram</button>
+    <button onclick="showTab('class')">Class</button>
+    <button onclick="showTab('sequence')">Sequence</button>
+    <button onclick="showTab('refleksi')">Refleksi</button>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<div class="topbar">
+    <h1>Roti Kacang Tebing Tinggi</h1>
+</div>
+
+<div class="content">
+
+<!-- POTENSI -->
+<div id="potensi" class="tab active">
+    <div class="card">
+        <h2>Potensi</h2>
+        <p>Website ini memperluas pemasaran roti kacang secara digital dengan sistem yang efisien dan modern.</p>
+    </div>
+</div>
+
+<!-- ANALISIS -->
+<div id="analisis" class="tab">
+    <div class="card">
+        <h2>Analisis</h2>
+        <p>Melibatkan pelanggan dan admin untuk transaksi dan pengelolaan produk.</p>
+    </div>
+</div>
+
+<!-- KONSEP -->
+<div id="konsep" class="tab">
+    <div class="card">
+        <h2>Konsep</h2>
+        <p>Sistem e-commerce sederhana dengan alur login, produk, keranjang, dan pembayaran.</p>
+    </div>
+</div>
+
+<!-- USE CASE -->
+<div id="usecase" class="tab">
+    <div class="card">
+        <h2>Use Case</h2>
+         <div class="usecase-box">
+                <h3>👤 User (Pelanggan)</h3>
+                <ul>
+                    <li>Login ke sistem</li>
+                    <li>Melihat daftar produk</li>
+                    <li>Memilih varian roti</li>
+                    <li>Menambahkan ke keranjang</li>
+                    <li>Melihat total harga</li>
+                    <li>Melakukan checkout</li>
+                    <li>Melakukan pembayaran</li>
+                </ul>
+            </div>
+
+            <!-- ADMIN -->
+            <div class="usecase-box">
+                <h3>🛠️ Admin</h3>
+                <ul>
+                    <li>Login ke sistem</li>
+                    <li>Menambah produk</li>
+                    <li>Mengedit produk</li>
+                    <li>Menghapus produk</li>
+                    <li>Mengelola informasi produk</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- ACTIVITY -->
+<div id="activity" class="tab">
+    <div class="card">
+        <h2>Activity</h2>
+        <p>Login → pilih produk → checkout → bayar → selesai.</p>
+    </div>
+</div>
+
+<!-- DIAGRAM -->
+<div id="diagram" class="tab">
+    <div class="card">
+        <h2>Diagram</h2>
+        <img src="harees.drawio.png">
+    </div>
+</div>
+
+<!-- CLASS -->
+<div id="class" class="tab">
+    <div class="card">
+        <h2>Class</h2>
+        <p>User, Produk, Keranjang, Transaksi, Pembayaran</p>
+        <img src="class.jpeg">
+    </div>
+</div>
+
+<!-- DIAGRAM -->
+<div id="sequence" class="tab">
+    <div class="card">
+        <h2>Sequence</h2>
+        <img src="seqq.jpeg">
+    </div>
+</div>
+
+<!-- REFLEKSI -->
+<div id="refleksi" class="tab">
+    <div class="card">
+        <h2>Refleksi</h2>
+        <p>Memahami sistem dari analisis hingga implementasi menggunakan UML.</p>
+    </div>
+</div>
+
+
+
+<section id="website" class="content-section">
+  <h2>🌐 Website Project</h2>
+
+  <div class="card website-card">
+    <h3>🔗 Link Website Roti Kacang</h3>
+    <p>Ini adalah website hasil deploy dari project sistem roti kacang Tebing Tinggi.</p>
+
+    <div class="link-box">
+      <input type="text" value="https://hareesonlyfans.github.io/Roti-Kacang-" id="webLink" readonly>
+      <button onclick="copyLink()">Copy</button>
+    </div>
+
+    <a href="https://hareesonlyfans.github.io/web/" target="_blank" class="btn-open">
+      🚀 Buka Website
+    </a>
+  </div>
+</section>
+
+</div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
